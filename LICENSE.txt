@@ -1,0 +1,19 @@
+Copyright (c) 2026 GIOVANNI COSENTINO. All rights reserved.
+
+This repository contains screenshots and descriptive text about the program
+"Outpost". It is published for viewing only.
+
+No license or permission is granted, expressly or by implication, to copy,
+modify, merge, publish, distribute, sublicense, sell, reverse engineer, or
+create derivative works of the Outpost program, its source code, its user
+interface, its design, or any text, image or other material in this
+repository, in whole or in part, without the prior written permission of the
+copyright holder.
+
+Viewing this repository on GitHub, and any use that GitHub's Terms of Service
+allow for public repositories (such as viewing and forking within GitHub), do
+not grant any additional rights in the Outpost program or its source code,
+which is not published here.
+
+THE MATERIALS IN THIS REPOSITORY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED.
