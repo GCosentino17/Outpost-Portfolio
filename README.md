@@ -6,7 +6,7 @@ Outpost keeps every application, contact, conversation and follow-up in one plac
 
 > **This repository is a showcase only.** It contains screenshots and a description of the program. The source code is not published, and no license to use, copy, modify or redistribute it is granted. See [Rights](#rights).
 
-![Outpost Dashboard](images/dashboard.png)
+![Outpost Dashboard](Images/dashboard.png)
 
 ---
 
@@ -15,7 +15,7 @@ Outpost keeps every application, contact, conversation and follow-up in one plac
 ### Track every application
 Keep each application with its company, job title, status, source, salary range, work arrangement (remote, hybrid, onsite), notes and job description. Status tabs show how many applications sit in each stage (Applied, Screening, Interview, Offer, Accepted, Ghosted, Rejected, Withdrawn/Declined) so you can read the state of your search in a second.
 
-![Applications](images/applications.png)
+![Applications](Images/applications.png)
 
 ### Know who to follow up with
 The Dashboard shows overdue follow-ups, warnings and upcoming touch points. A "Who to follow up with" card lists recruiters and agency contacts you have not spoken to in a while, and anything you planned that is now due. One click opens the activity log with that person already chosen.
@@ -26,12 +26,12 @@ Record emails, calls, interviews and outcomes against an application, or against
 ### Contacts and recruiting firms
 Keep recruiters, hiring managers and referrals together with the company or agency they work for. Recruiting firms have their own window with their contacts, the applications that came through them, specialties, notes and a "days without contact" reminder.
 
-![Contacts](images/contacts.png)
+![Contacts](Images/contacts.png)
 
 ### Compare pay with the market
 Save market pay figures once and see every application's posted salary range against them, with a bar for the market range and one for the posted range. Optional lookups use U.S. Bureau of Labor Statistics wage data and U.S. Department of Labor H-1B filings.
 
-![Compensation](images/compensation.png)
+![Compensation](Images/compensation.png)
 
 ### More
 - **Companies:** a table, a timeline of events per company, and charts of outcomes and response times; tags and logos.
@@ -44,7 +44,7 @@ Save market pay figures once and see every application's posted salary range aga
 <details>
 <summary>Dark theme</summary>
 
-![Outpost Dashboard, dark theme](images/dashboard-dark.png)
+![Outpost Dashboard, dark theme](Images/dashboard-dark.png)
 
 </details>
 
